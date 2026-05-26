@@ -1,0 +1,12 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/register": "pages/register.js",
+  "/login": "pages/login.js",
+  "/executions": "pages/executions.js",
+  "/dashboard": "pages/dashboard.js",
+  "/settings": "pages/settings.js",
+  "/workflows/builder": "pages/workflows/builder.js",
+  "/integrations": "pages/integrations.js"
+}
